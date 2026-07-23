@@ -1,6 +1,6 @@
  # Hi there, I'm Augustine 👋
 
-💻 Full Stack Web Developer | MERN Stack | PHP Laravel | AWS Cloud Enthusiast  
+💻 Road to becoming AI Engineer... roadmap currently in Typescript learning... 
 
 I’m passionate about building scalable web apps, cloud-based solutions, and modern front-end experiences.  
 Currently exploring **AWS serverless architecture (Lambda, DynamoDB, S3)** while sharpening my **MERN Stack & Laravel** projects.  
