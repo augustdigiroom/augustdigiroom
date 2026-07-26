@@ -2,8 +2,11 @@
 
 💻 Road to becoming AI Engineer... roadmap currently in Typescript learning... 
 
-I’m passionate about building scalable web apps, cloud-based solutions, and modern front-end experiences.  
-Currently exploring **AWS serverless architecture (Lambda, DynamoDB, S3)** while sharpening my **MERN Stack & Laravel** projects.  
+ I’m passionate about building scalable backend applications, cloud-native solutions, and modern software systems.
+
+Currently, I'm strengthening my skills in TypeScript, Backend Development, AWS Cloud Services, and Software Engineering, while building real-world projects with the MERN Stack. My learning journey focuses on creating production-ready APIs, mastering modern backend architecture, and continuously improving through hands-on development.
+
+My long-term goal is to become an AI Engineer, combining strong software engineering fundamentals, cloud computing, backend development, and artificial intelligence to build intelligent, scalable, and impactful applications.
 
 ---
 
@@ -26,16 +29,6 @@ Currently exploring **AWS serverless architecture (Lambda, DynamoDB, S3)** while
 
 
 🔹 [**Course Booking Management System**](https://github.com/augustdigiroom/Course-Booking-with-React-JS) – Designed and implemented a booking system with MongoDB, Express.js, and React.js. Added JWT authentication, role-based access control, and middleware for admin/user functions. 
-
-🔹 [**Laravel Blog App**](https://github.com/augustdigiroom/Laravel-Blog-App) – A simple and functional Blog Application built with Laravel Framework and MySQL (XAMPP). 
-This project demonstrates core features of a blogging platform, including authentication, user management, and CRUD operations for blog posts.
- 
-
----
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=augustdigiroom&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=augustdigiroom&layout=compact&theme=tokyonight)
 
 ---
 
