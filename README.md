@@ -1,6 +1,6 @@
  # Hi there, I'm Augustine 👋
 
-💻 Road to becoming AI Engineer... roadmap currently in Typescript learning... 
+💻 Road to becoming AI Engineer... roadmap currently in PostgreSQL learning...
 
  I’m passionate about building scalable backend applications, cloud-native solutions, and modern software systems.
 
